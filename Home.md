@@ -42,8 +42,14 @@ Welcome to the sandbox wiki!
 
 # space separator&#x200A;space separator
 
+# space separator&#x2028;space separator
+
+# space separator&#x2029;space separator
+
 # space separator&#x202F;space separator
 
 # space separator&#x205F;space separator
 
 # space separator&#x3000;space separator
+
+# space separator&#xfeff;space separator
